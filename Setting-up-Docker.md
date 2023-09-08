@@ -1,4 +1,4 @@
-Nearly all of our projects require docker to develop.
+The template requires docker.
 
 Because some projects need the CUDA toolkit, we have to use docker-ce inside of WSL rather than Docker Desktop with a WSL backend. (At least as of May 2022).
 
