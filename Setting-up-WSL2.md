@@ -1,4 +1,4 @@
-# Setting up Windows for Subsystem for Linux 2
+## Setting up Windows for Subsystem for Linux 2
 
 1. Inside Windows Features, make sure "Virtual Machine Platform" is enabled.
 2. Restart
