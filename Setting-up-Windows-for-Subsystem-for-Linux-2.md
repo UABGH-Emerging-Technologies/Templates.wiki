@@ -1,9 +1,0 @@
-## Setup Instructions
-
-1. Inside Windows Features, make sure "Virtual Machine Platform" is enabled.
-2. Restart
-3. In an elevated powershell prompt, run wsl --install
-4. Confirm WSL and Ubuntu installation with wsl -l -v. You should see Ubuntu listed with version 2.
-5. If not, run wsl --set-default-version 2 followed by wsl --update
-
-You may need to launch Ubuntu from the start menu between steps 3 and 4 to get WSL to see the installation (which happens by default with step 2). If Ubuntu does not automatically install, it can also be installed from the Windows Store (preferably the most recent LTS version).
