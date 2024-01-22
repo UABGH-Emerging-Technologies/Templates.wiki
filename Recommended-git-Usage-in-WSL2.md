@@ -22,3 +22,6 @@ git config --global user.email "youremail@domain.com"
 ```
 
 In each project with a containerized development environment, you will likely need to run these once without the `--global` flag.
+
+### Troubleshooting
+Depending on the repository for the new project, users may have to setup programmatic access to the repository. For example, GitHub requires use of a personal access token to programmatically access repositories. Users can follow the instructions [here](https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed) to setup a personal access token on GitHub and integrate it into their operating system (via Windows Credential Manager, for example.)
