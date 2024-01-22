@@ -1,4 +1,4 @@
-The smoothest pathway is to finish setting up WSL before installing VSCode.
+VSCode is the recommended environment for using tools developed by the UAB Perioperative Data Science Team. The smoothest pathway is to finish setting up WSL before installing VSCode.
 
 After WSL is setup, complete steps 2 and 3 of Microsoft's VSCode installation instructions.
 https://code.visualstudio.com/docs/remote/wsl
