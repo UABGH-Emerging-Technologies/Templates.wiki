@@ -27,7 +27,7 @@ pip install cookiecutter
 To create a new project using the STREAM template, navigate to the parent directory where you want your project to reside and run:
 
 ```sh
-cookiecutter https://github.com/your_username/STREAM.git
+cookiecutter https://github.com/UABPeriopAI/MLOpsTemplate -- checkout main --directory cc-codebase
 ```
 
 You will then be prompted to enter values for the variables defined in `cookiecutter.json`, which will be used to customize your new project.
