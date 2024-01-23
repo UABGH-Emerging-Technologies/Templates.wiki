@@ -1,6 +1,6 @@
 The template requires docker.
 
-Because some projects need the CUDA toolkit, we have to use docker-ce inside of WSL rather than Docker Desktop with a WSL backend. (At least as of May 2022).
+Because some projects need the CUDA toolkit, we have to use docker-ce inside of WSL rather than Docker Desktop with a WSL backend. (At least as of May 2022). If you don't plan to use a GPU, you can use [standard Docker installation protocols](https://docs.docker.com/desktop/install/windows-install/).
 
 # Ensures not older packages are installed
 ```
