@@ -4,6 +4,8 @@ Welcome to the MLOpsTemplate wiki!
 
 STREAM is a powerful MLOps template designed to facilitate collaborative code development, automate processes, and ensure data traceability in machine learning workflows.
 
+If you're here for additional installation and setup guidance, use the pages on the right.
+
 ## Repository Structure
 
 The repository is organized into two main directories:
