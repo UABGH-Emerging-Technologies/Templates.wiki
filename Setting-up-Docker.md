@@ -63,7 +63,7 @@ First, run
 ```
 docker version
 ```
-You should get *no* permissions errors if things went well.
+You should get *no* permissions errors if things went well. If you do get permission errors, try again running as root (e.g., sudo docker version)
 
 You can then try
 ```
