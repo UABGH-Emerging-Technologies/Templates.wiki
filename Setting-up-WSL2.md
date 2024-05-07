@@ -3,7 +3,7 @@ Follow these instructions to setup Windows Subsystem for Linux to use the tools 
 1. Inside Windows Features, make sure "Virtual Machine Platform" and "Hyper-V" are enabled.
 2. Restart 
 3. In an elevated Power Shell prompt, run `wsl --install`
-4. You will be prompted to enter a User Name and Password for the new Linux installation - Remember these as the are root
+4. After Ubuntu installs, you will be prompted to enter a User Name and Password for the new Linux installation - Remember these as they will be used for root access
 5. Restart again
 6. Confirm WSL and Ubuntu installation with the command `wsl -l -v` in Power Shell. You should see Ubuntu listed with version 2.
 7. If not, run `wsl --set-default-version 2` followed by `wsl --update`
